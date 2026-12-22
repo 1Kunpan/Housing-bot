@@ -12,6 +12,7 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 INCOME = int(re.sub(r"\D", "", os.environ.get("INCOME", "")) or 0)
 STATE = Path(os.environ.get("STATE_FILE", HERE / "state.json"))
+STATS = STATE.with_name("stats.json")  # счёт по сайтам: прислано, подходит, интересно, мимо
 KEEP_DAYS = 3  # исчезло на 3+ дня и вернулось = снова новое
 
 SIGNAL = re.compile(r"\$\s?\d|bed(room)?s?\b|studio|\bunits?\b|\brent|apartment|vacan|wait\s?list|lottery|\bAMI\b|"
@@ -293,14 +294,57 @@ def tg(method, **data):
     return r
 
 
-def send(text, quiet=False):
+def send(text, quiet=False, buttons=None):
+    extra = {"reply_markup": buttons} if buttons else {}
     r = tg("sendMessage", chat_id=CHAT, text=text, parse_mode="HTML", disable_notification=quiet,
-           link_preview_options={"is_disabled": True})
+           link_preview_options={"is_disabled": True}, **extra)
     if not r.ok:
         raise RuntimeError(f"Telegram не принял сообщение: HTTP {r.status_code}")  # токен в лог не попадает
 
 
-def alert(site, b, level, notes):
+def keyboard(site_id, vote=None):
+    return {"inline_keyboard": [[
+        {"text": ("✅ " if vote == "yes" else "") + "👍 Интересно", "callback_data": f"yes:{site_id}"},
+        {"text": ("✅ " if vote == "no" else "") + "👎 Мимо", "callback_data": f"no:{site_id}"}]]}
+
+
+def site_stats(stats, site):
+    return stats["sites"].setdefault(key(site["url"]), {"name": site["name"], "sent": 0, "fit": 0, "yes": 0, "no": 0})
+
+
+def read_votes(stats):
+    """Забирает нажатия кнопок с прошлой проверки. Голос можно поменять, считается последний."""
+    r = tg("getUpdates", offset=stats["offset"], allowed_updates=["message", "callback_query"])
+    if not r.ok:
+        return print(f"Кнопки не прочитаны: HTTP {r.status_code}")
+    changed = {}
+    for u in r.json().get("result", []):
+        stats["offset"] = u["update_id"] + 1
+        q = u.get("callback_query")
+        if not q or str(q.get("message", {}).get("chat", {}).get("id")) != CHAT:
+            continue
+        vote, _, site_id = q.get("data", "").partition(":")
+        rec, msg = stats["sites"].get(site_id), str(q["message"]["message_id"])
+        if vote not in ("yes", "no") or not rec:
+            continue
+        old = stats["votes"].get(msg)
+        if old != vote:
+            if old:
+                rec[old] -= 1
+            rec[vote] += 1
+            stats["votes"][msg] = vote
+            changed[msg] = (site_id, vote)
+    for msg, (site_id, vote) in changed.items():
+        tg("editMessageReplyMarkup", chat_id=CHAT, message_id=int(msg), reply_markup=keyboard(site_id, vote))
+    stats["votes"] = dict(list(stats["votes"].items())[-500:])
+    print(f"Новых оценок: {len(changed)}")
+
+
+def save_stats(stats):
+    STATS.write_text(json.dumps(stats, ensure_ascii=False, indent=1), "utf-8")
+
+
+def alert(site, b, level, notes, stats):
     e = html.escape
     body = "\n".join(dict.fromkeys(b["text"]))
     body = body[:900] + ("…" if len(body) > 900 else "")
@@ -313,7 +357,11 @@ def alert(site, b, level, notes):
     if b["mails"]:
         out.append("✉️ " + e(", ".join(b["mails"][:3])) + ("" if b["forms"] else " (запроси анкету)"))
     out.append("🔗 " + link(b["detail"] or site["url"], "Открыть объявление" if b["detail"] else "Открыть сайт"))
-    send("\n".join(out), quiet=level != "ok")
+    rec = site_stats(stats, site)
+    send("\n".join(out), quiet=level != "ok", buttons=keyboard(key(site["url"])))
+    rec["sent"] += 1
+    rec["fit"] += level == "ok"
+    save_stats(stats)
     for u in b["pdfs"][:2]:  # сам файл в чат; если Telegram не смог скачать, ссылка выше остаётся
         try:
             tg("sendDocument", chat_id=CHAT, document=u, disable_notification=True)
@@ -343,6 +391,15 @@ async def main():
     cfg = json.loads((HERE / "config.json").read_text("utf-8"))
     sites = [s for s in json.loads(Path(os.environ.get("SITES_FILE", HERE / "sites.json")).read_text("utf-8")) if s.get("enabled", True)]
     state = json.loads(STATE.read_text("utf-8")) if STATE.exists() else {}
+    stats = json.loads(STATS.read_text("utf-8")) if STATS.exists() else {"offset": 0, "sites": {}, "votes": {}}
+    read_votes(stats)
+    save_stats(stats)
+    if os.environ.get("EXAMPLE") == "true":  # образец сообщения: реальная квартира, найденная до запуска
+        site = next(x for x in sites if x["name"] == "iAfford NY")
+        page = "https://iaffordny.com/re-rentals/2156930"
+        alert(site, {"text": ["2337 Bedford Avenue, Unit 5F", "Brooklyn", "Rent: $2,125.64", "1-Bedroom, 1-3 People",
+                              "2 People: $79,394 - $176,410"], "forms": [page], "pdfs": [], "mails": [], "detail": page},
+              "ok", ["✅ доход попадает в диапазон $79,394–$176,410"], stats)
     js, today = (HERE / "extract.js").read_text("utf-8"), dt.date.today()
     oldest = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
     first_run, started, failed = not state, [], []
@@ -391,7 +448,7 @@ async def main():
                 continue
             site, st, pages, found, more = res
             for b, level, notes in found:
-                alert(site, b, level, notes)
+                alert(site, b, level, notes, stats)
             if more > 0:
                 send(f"➕ {html.escape(site['name'])}: ещё {more} новых. {html.escape(site['url'])}")
             # Запоминаем только после отправки, чтобы сбой Telegram не съел объявление.
