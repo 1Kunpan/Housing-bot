@@ -318,10 +318,17 @@ def alert(site, b, level, notes):
 
 
 def show_chat_id():
-    ids = {u["message"]["chat"]["id"] for u in tg("getUpdates").json().get("result", []) if "message" in u}
+    me = tg("getMe")
+    if not me.ok:
+        sys.exit(f"Telegram не принял токен (HTTP {me.status_code}). Проверь секрет TELEGRAM_BOT_TOKEN.")
+    print("Токен верный, бот: @" + me.json()["result"]["username"])
+    r = tg("getUpdates")
+    if not r.ok:
+        sys.exit(f"Telegram не отдал сообщения (HTTP {r.status_code})")
+    ids = {u["message"]["chat"]["id"] for u in r.json().get("result", []) if "message" in u}
     for i in ids:
         tg("sendMessage", chat_id=i, text=f"Твой chat ID: {i}\nДобавь его в секрет TELEGRAM_CHAT_ID.")
-    print("Chat ID отправлен тебе в Telegram." if ids else "Напиши боту любое сообщение и запусти ещё раз.")
+    print("Chat ID отправлен тебе в Telegram." if ids else "Боту ещё никто не писал. Напиши ему любое сообщение и запусти ещё раз.")
 
 
 async def main():
