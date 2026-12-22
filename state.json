@@ -146,8 +146,7 @@
 }
 },
 "https://ahgleasing.com/": {
-"fails": 1,
-"reason": "TimeoutError",
+"fails": 0,
 "seen": {
 "3636d71ff6650bb5": "2026-12-22",
 "5825f4e53a361104": "2026-12-22",
@@ -256,8 +255,7 @@
 }
 },
 "https://fifthave.org/re-rental-availabilities/": {
-"fails": 1,
-"reason": "\u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0443\u0441\u0442\u0430\u044f",
+"fails": 0,
 "seen": {
 "067643844eb85ff5": "2026-12-22",
 "06cb75f132725b4b": "2026-12-22",
@@ -826,7 +824,7 @@
 }
 },
 "https://ibis.powerappsportals.com/": {
-"fails": 3,
+"fails": 4,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 403",
 "seen": {}
 },
@@ -3057,6 +3055,7 @@
 "187897ce0afcf20b": "2026-12-22",
 "1cd04564c2e1043d": "2026-12-22",
 "24f263cfbe6412ee": "2026-12-22",
+"29980797dddda17c": "2026-12-22",
 "30de18cc4ea2bf46": "2026-12-22",
 "511fcdddb45c57ca": "2026-12-22",
 "5f669d19edd63f1c": "2026-12-22",
@@ -3233,7 +3232,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 3,
+"fails": 4,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3817,6 +3816,7 @@
 "3e7c99dc0ebad28b": "2026-12-22",
 "40fd2e043b194d90": "2026-12-22",
 "432f19d112249767": "2026-12-22",
+"48d77aa8b3bed950": "2026-12-22",
 "4bd19e3a3117c2eb": "2026-12-22",
 "4f236f94ee4a8f59": "2026-12-22",
 "50864462c9cef70f": "2026-12-22",
@@ -3854,7 +3854,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 3,
+"fails": 4,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
