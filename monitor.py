@@ -244,11 +244,15 @@ async def read_site(ctx, site, js):
             b = page.get_by_role("button", name="Next", exact=True)
             if not await b.count() or not await b.first.is_enabled():
                 break
-            await b.first.click()
+            await b.first.evaluate("e => e.click()")  # всплывающее окно не мешает
             await page.wait_for_timeout(2000)
             await settle(page)
             out.append(await page.evaluate(js))
+        if sum(len(l["t"]) for d in out for l in d["lines"]) < 60:  # медленная страница: ждём и читаем ещё раз
+            await page.wait_for_timeout(8000)
+            out = await read_frames(page, js)
         if sum(len(l["t"]) for d in out for l in d["lines"]) < 60:
+            print(f"  пусто: {await page.title()!r}, html {len(await page.content())}")
             raise Failed("страница пустая")
         return out
     finally:
