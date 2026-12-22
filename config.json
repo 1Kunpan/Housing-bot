@@ -1,0 +1,9 @@
+{
+  "household_size": 2,
+  "max_rent": 2300,
+  "wanted_areas": ["Brooklyn", "Queens", "Manhattan", "New Jersey", "Hoboken"],
+  "skip_other_boroughs": true,
+  "max_alerts_per_site": 8,
+  "error_alert_after_failures": 6,
+  "ami_100_nyc_for_household": 135700
+}
