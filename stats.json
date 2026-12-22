@@ -28,6 +28,20 @@
    "fit": 1,
    "yes": 0,
    "no": 0
+  },
+  "8bc2ff0d997b595f": {
+   "name": "Tax Solute",
+   "sent": 1,
+   "fit": 0,
+   "yes": 0,
+   "no": 0
+  },
+  "397648e91da1d929": {
+   "name": "Taxace NY",
+   "sent": 1,
+   "fit": 1,
+   "yes": 0,
+   "no": 0
   }
  },
  "votes": {}
