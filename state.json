@@ -146,7 +146,7 @@
 }
 },
 "https://ahgleasing.com/": {
-"fails": 1,
+"fails": 2,
 "reason": "TimeoutError",
 "seen": {
 "3636d71ff6650bb5": "2026-12-23",
@@ -216,7 +216,7 @@
 }
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 5,
+"fails": 6,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -257,7 +257,7 @@
 }
 },
 "https://fifthave.org/re-rental-availabilities/": {
-"fails": 1,
+"fails": 2,
 "reason": "\u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0443\u0441\u0442\u0430\u044f",
 "seen": {
 "067643844eb85ff5": "2026-12-23",
@@ -1491,6 +1491,7 @@
 "073987ac02c1f41d": "2026-12-23",
 "08a7f38c9d62ac1a": "2026-12-23",
 "0ad2993f36fc51dc": "2026-12-23",
+"0b3dd68a30dd026f": "2026-12-23",
 "0b6302753961ef95": "2026-12-23",
 "0bc9515bedbdfeac": "2026-12-23",
 "0bf3166a0460f9d4": "2026-12-23",
@@ -1729,6 +1730,7 @@
 "dadab66a74f5bb08": "2026-12-23",
 "db34b564bf8c9685": "2026-12-23",
 "db7c30ac8960f730": "2026-12-23",
+"dbe89d55d7d88ed7": "2026-12-23",
 "dc074d9c4e4cbc1f": "2026-12-23",
 "dc55d4e4010606a8": "2026-12-23",
 "dcd39d5fc5f3d2c5": "2026-12-23",
@@ -1745,9 +1747,11 @@
 "e81c4cc6f0109126": "2026-12-23",
 "e8e1416da3bb13ca": "2026-12-23",
 "ea569f62cd0e97cf": "2026-12-23",
+"ea8ef474e942b6ee": "2026-12-23",
 "eb8d87e26f2acbee": "2026-12-23",
 "ec6e07345e8353a7": "2026-12-23",
 "ed07ccad15bbfa0a": "2026-12-23",
+"ee069d1796308f80": "2026-12-23",
 "eef573dd4d8a45c9": "2026-12-23",
 "ef0ea2e9b1993ad3": "2026-12-23",
 "f22e39b92ac3f011": "2026-12-23",
@@ -3269,7 +3273,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 51,
+"fails": 52,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3898,7 +3902,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 51,
+"fails": 52,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
