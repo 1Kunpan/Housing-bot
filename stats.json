@@ -17,8 +17,8 @@
   },
   "8fc6eb3c8556f583": {
    "name": "Pronto Housing",
-   "sent": 1,
-   "fit": 1,
+   "sent": 5,
+   "fit": 5,
    "yes": 0,
    "no": 0
   },
@@ -40,6 +40,13 @@
    "name": "Taxace NY",
    "sent": 1,
    "fit": 1,
+   "yes": 0,
+   "no": 0
+  },
+  "64213936a8667201": {
+   "name": "MGNY Consulting",
+   "sent": 1,
+   "fit": 0,
    "yes": 0,
    "no": 0
   }
