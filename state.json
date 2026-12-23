@@ -146,8 +146,7 @@
 }
 },
 "https://ahgleasing.com/": {
-"fails": 2,
-"reason": "TimeoutError",
+"fails": 0,
 "seen": {
 "3636d71ff6650bb5": "2026-12-23",
 "5825f4e53a361104": "2026-12-23",
@@ -216,7 +215,7 @@
 }
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 3,
+"fails": 4,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -257,8 +256,7 @@
 }
 },
 "https://fifthave.org/re-rental-availabilities/": {
-"fails": 2,
-"reason": "\u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0443\u0441\u0442\u0430\u044f",
+"fails": 0,
 "seen": {
 "067643844eb85ff5": "2026-12-23",
 "06cb75f132725b4b": "2026-12-23",
@@ -827,9 +825,23 @@
 }
 },
 "https://ibis.powerappsportals.com/": {
-"fails": 49,
-"reason": "Error",
-"seen": {}
+"fails": 0,
+"seen": {
+"2419329067823cab": "2026-12-23",
+"2456d866eeb3ff92": "2026-12-23",
+"2cd1054209b8cfa3": "2026-12-23",
+"3820cee8d5cdbac4": "2026-12-23",
+"511fcdddb45c57ca": "2026-12-23",
+"5dd08e3096899fa8": "2026-12-23",
+"647a08b826db2781": "2026-12-23",
+"67a5d00ece0393c5": "2026-12-23",
+"75070a007c4e17c4": "2026-12-23",
+"7c9c48a1106f700c": "2026-12-23",
+"84b146d94e4e2924": "2026-12-23",
+"c8d60cd93de17cef": "2026-12-23",
+"eaa0b50806099ed7": "2026-12-23",
+"eb0254a623c0c2c0": "2026-12-23"
+}
 },
 "https://ihrerentals.com/": {
 "fails": 0,
@@ -3255,7 +3267,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 49,
+"fails": 50,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3858,6 +3870,7 @@
 "7c59dfc16e9f3555": "2026-12-23",
 "8476bda506cb4730": "2026-12-23",
 "8851f7f9881a208b": "2026-12-23",
+"8bc23174d1d32133": "2026-12-23",
 "93d295e17ad59993": "2026-12-23",
 "955c0ff445481304": "2026-12-23",
 "96272c89f3963bff": "2026-12-23",
@@ -3883,7 +3896,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 49,
+"fails": 50,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
