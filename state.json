@@ -146,7 +146,8 @@
 }
 },
 "https://ahgleasing.com/": {
-"fails": 0,
+"fails": 1,
+"reason": "TimeoutError",
 "seen": {
 "3636d71ff6650bb5": "2026-12-23",
 "5825f4e53a361104": "2026-12-23",
@@ -215,7 +216,7 @@
 }
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 1,
+"fails": 2,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -256,7 +257,8 @@
 }
 },
 "https://fifthave.org/re-rental-availabilities/": {
-"fails": 0,
+"fails": 1,
+"reason": "\u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0443\u0441\u0442\u0430\u044f",
 "seen": {
 "067643844eb85ff5": "2026-12-23",
 "06cb75f132725b4b": "2026-12-23",
@@ -825,8 +827,8 @@
 }
 },
 "https://ibis.powerappsportals.com/": {
-"fails": 7,
-"reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 403",
+"fails": 8,
+"reason": "Error",
 "seen": {}
 },
 "https://ihrerentals.com/": {
@@ -2515,6 +2517,7 @@
 "38f10447a7e50b36": "2026-12-23",
 "398991009da1d251": "2026-12-23",
 "39d411436afee7ae": "2026-12-23",
+"3a9697b614522957": "2026-12-23",
 "3ac6bfebaaa6d5a6": "2026-12-23",
 "3be1d422a46085e1": "2026-12-23",
 "3db8b3f6d5df9cd4": "2026-12-23",
@@ -2609,6 +2612,7 @@
 "a63c7c2c42f85334": "2026-12-23",
 "a8d2cc25b929dbfd": "2026-12-23",
 "aa6d1c4e75e687a0": "2026-12-23",
+"ab0002ea7ab54db7": "2026-12-23",
 "b01907dcd5e014cf": "2026-12-23",
 "b1294b500c5a8a81": "2026-12-23",
 "b3d4cd641cbb8123": "2026-12-23",
@@ -3063,7 +3067,7 @@
 "187897ce0afcf20b": "2026-12-23",
 "1cd04564c2e1043d": "2026-12-23",
 "24f263cfbe6412ee": "2026-12-23",
-"29980797dddda17c": "2026-12-22",
+"29980797dddda17c": "2026-12-23",
 "30de18cc4ea2bf46": "2026-12-23",
 "511fcdddb45c57ca": "2026-12-23",
 "5f669d19edd63f1c": "2026-12-23",
@@ -3240,7 +3244,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 7,
+"fails": 8,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3868,7 +3872,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 7,
+"fails": 8,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
