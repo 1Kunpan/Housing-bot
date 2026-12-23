@@ -286,12 +286,19 @@ async def enrich(ctx, site, block, js):
 
 
 def tg(method, **data):
-    r = requests.post(f"{API}/bot{TOKEN}/{method}", json=data, timeout=40)
-    if r.status_code == 429:
-        import time
-        time.sleep(min(r.json().get("parameters", {}).get("retry_after", 5), 60))
-        r = requests.post(f"{API}/bot{TOKEN}/{method}", json=data, timeout=40)
-    return r
+    import time
+    for attempt in range(4):
+        try:
+            r = requests.post(f"{API}/bot{TOKEN}/{method}", json=data, timeout=40)
+        except requests.exceptions.ConnectionError:  # связь оборвалась: пробуем ещё, адрес с токеном в лог не выводим
+            if attempt == 3:
+                raise RuntimeError("Telegram недоступен: связь обрывается") from None
+            time.sleep(5 * (attempt + 1))
+            continue
+        if r.status_code == 429 and attempt < 3:
+            time.sleep(min(r.json().get("parameters", {}).get("retry_after", 5), 60))
+            continue
+        return r
 
 
 def send(text, quiet=False, buttons=None):

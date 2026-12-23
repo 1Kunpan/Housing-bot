@@ -35,6 +35,7 @@ jobs:
           git config user.name housing-bot
           git config user.email housing-bot@users.noreply.github.com
       - name: Check sites
+        id: check
         run: ./check_loop.sh
         env:
           PYTHONUNBUFFERED: "1"
@@ -44,7 +45,7 @@ jobs:
           EXAMPLE: ${{ inputs.example }}
           DURATION: ${{ inputs.duration || '19800' }}
       - name: Start next run
-        if: success() && inputs.example != true
+        if: always() && !cancelled() && steps.check.outcome != 'skipped' && inputs.example != true
         run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/monitor.yml/dispatches" -f ref=main
         env:
           GH_TOKEN: ${{ github.token }}
