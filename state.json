@@ -112,7 +112,7 @@
 }
 },
 "https://afny.org/re-rentals": {
-"fails": 2,
+"fails": 3,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 403",
 "seen": {
 "05812c4d496ac667": "2026-12-28",
@@ -223,7 +223,7 @@
 }
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 270,
+"fails": 271,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -769,7 +769,7 @@
 }
 },
 "https://iaffordny.com/re-rentals": {
-"fails": 2,
+"fails": 3,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 403",
 "seen": {
 "056e22b6f7137dc5": "2026-12-28",
@@ -2527,8 +2527,7 @@
 }
 },
 "https://www.affordablehomesnewjersey.com/rental-opportunities/current-listings/": {
-"fails": 1,
-"reason": "Error",
+"fails": 0,
 "seen": {
 "002845adbac81420": "2026-12-28",
 "01b8016fdce455c4": "2026-12-28",
@@ -2578,7 +2577,7 @@
 "38f10447a7e50b36": "2026-12-28",
 "398991009da1d251": "2026-12-28",
 "39d411436afee7ae": "2026-12-28",
-"3a9697b614522957": "2026-12-26",
+"3a9697b614522957": "2026-12-28",
 "3ac6bfebaaa6d5a6": "2026-12-28",
 "3be1d422a46085e1": "2026-12-28",
 "3db8b3f6d5df9cd4": "2026-12-28",
@@ -2673,7 +2672,7 @@
 "a63c7c2c42f85334": "2026-12-28",
 "a8d2cc25b929dbfd": "2026-12-28",
 "aa6d1c4e75e687a0": "2026-12-28",
-"ab0002ea7ab54db7": "2026-12-26",
+"ab0002ea7ab54db7": "2026-12-28",
 "b01907dcd5e014cf": "2026-12-28",
 "b1294b500c5a8a81": "2026-12-28",
 "b3d4cd641cbb8123": "2026-12-28",
@@ -3304,7 +3303,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 316,
+"fails": 317,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3934,7 +3933,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 316,
+"fails": 317,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
