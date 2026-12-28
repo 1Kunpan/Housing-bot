@@ -153,7 +153,8 @@
 }
 },
 "https://ahgleasing.com/": {
-"fails": 0,
+"fails": 1,
+"reason": "TimeoutError",
 "seen": {
 "3636d71ff6650bb5": "2026-12-28",
 "5825f4e53a361104": "2026-12-28",
@@ -222,7 +223,7 @@
 }
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 246,
+"fails": 247,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -263,7 +264,8 @@
 }
 },
 "https://fifthave.org/re-rental-availabilities/": {
-"fails": 0,
+"fails": 1,
+"reason": "\u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0443\u0441\u0442\u0430\u044f",
 "seen": {
 "067643844eb85ff5": "2026-12-28",
 "06cb75f132725b4b": "2026-12-28",
@@ -2450,7 +2452,8 @@
 }
 },
 "https://wavecrestrentals.com/section.php?id=1": {
-"fails": 0,
+"fails": 1,
+"reason": "TimeoutError",
 "seen": {
 "051061f422118a39": "2026-12-28",
 "0b52097c1429be4c": "2026-12-28",
@@ -3271,7 +3274,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 292,
+"fails": 293,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3901,7 +3904,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 292,
+"fails": 293,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4168,6 +4171,7 @@
 "9e720e53885580b1": "2026-12-28",
 "a3055c979d2bde28": "2026-12-28",
 "a78668be7c1262c5": "2026-12-28",
+"ad9c81e955a82ddf": "2026-12-28",
 "af7632513394169d": "2026-12-28",
 "b17bac150e3c8171": "2026-12-28",
 "b81811bb1105182d": "2026-12-28",
@@ -4175,6 +4179,7 @@
 "baed831623943be3": "2026-12-28",
 "bb706ef7b0dbec79": "2026-12-28",
 "bbfdd48d4d0eb8d5": "2026-12-28",
+"bffbe2c0ee893e9f": "2026-12-28",
 "c1e80596b68ce97d": "2026-12-28",
 "c31c45924a9b8337": "2026-12-28",
 "c9461b6a0b6c67d7": "2026-12-28",
