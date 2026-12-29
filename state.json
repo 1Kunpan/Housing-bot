@@ -222,7 +222,7 @@
 }
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 305,
+"fails": 306,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -2860,6 +2860,7 @@
 "3b1ee9af4858b044": "2026-12-29",
 "3cfc8a999c5e4e46": "2026-12-29",
 "3d59f7548e1af215": "2026-12-29",
+"3e1dfcaff27a7a29": "2026-12-29",
 "41c0645dc124d8f2": "2026-12-29",
 "44ed40c3cb126a34": "2026-12-29",
 "458e2344583cd9c1": "2026-12-29",
@@ -3299,7 +3300,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 351,
+"fails": 352,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3929,7 +3930,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 351,
+"fails": 352,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
