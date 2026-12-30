@@ -141,6 +141,7 @@
 "cae0905ec39e8ce5": "2026-12-30",
 "d6c93497775cea40": "2026-12-30",
 "dcddd78be80b6d9c": "2026-12-30",
+"e062a05f0831b754": "2026-12-30",
 "e3300db47b6973bb": "2026-12-30",
 "e901fadf493e24b2": "2026-12-30",
 "f4116002dd4697f6": "2026-12-30"
@@ -248,7 +249,7 @@
 "started": true
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 364,
+"fails": 365,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -2797,6 +2798,7 @@
 "e586cb54d6184788": "2026-12-30",
 "e5c7ffac26fed654": "2026-12-30",
 "e5c856ae32e229fa": "2026-12-30",
+"e85b00d6a28ce20b": "2026-12-30",
 "e9dfce0a2127a2d6": "2026-12-30",
 "ea3252281bc3bcec": "2026-12-30",
 "eb11ca8bed44f720": "2026-12-30",
@@ -3377,7 +3379,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 410,
+"fails": 411,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4064,7 +4066,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 410,
+"fails": 411,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
