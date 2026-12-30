@@ -41,5 +41,14 @@
   {"name": "Affordable Homes New Jersey", "url": "https://www.affordablehomesnewjersey.com/rental-opportunities/current-listings/", "region": "NJ"},
   {"name": "Hoboken: affordable housing", "url": "https://hobokennj.gov/resources/affordable-housing", "region": "NJ"},
   {"name": "Reside New York", "url": "https://residenewyork.com/property-status/open-market/", "enabled": false, "note": "Сайт закрыт проверкой Cloudflare от ботов"},
-  {"name": "Riverton Square (StreetEasy)", "url": "https://streeteasy.com/building/riverton-square", "enabled": false, "note": "Лучше сохранённый поиск с уведомлениями на самом StreetEasy"}
+  {"name": "Riverton Square (StreetEasy)", "url": "https://streeteasy.com/building/riverton-square", "enabled": false, "note": "Лучше сохранённый поиск с уведомлениями на самом StreetEasy"},
+  {"name": "Reasier", "url": "https://www.reasier.com/current-rent-stabilized", "kind": "stabilized", "must": "stabilized"},
+  {"name": "Openigloo Brooklyn", "url": "https://www.openigloo.com/listings/borough:brooklyn%7Cprice:0-2300%7Cstatus:rent-stabilized", "kind": "stabilized", "must": "rent-stabilized", "skip": "^Future\\b|move (left|right|up|down)|zoom|jump", "may_be_empty": true},
+  {"name": "Openigloo Queens", "url": "https://www.openigloo.com/listings/borough:queens%7Cprice:0-2300%7Cstatus:rent-stabilized", "kind": "stabilized", "must": "rent-stabilized", "skip": "^Future\\b|move (left|right|up|down)|zoom|jump", "may_be_empty": true},
+  {"name": "Openigloo Manhattan", "url": "https://www.openigloo.com/listings/borough:manhattan%7Cprice:0-2300%7Cstatus:rent-stabilized", "kind": "stabilized", "must": "rent-stabilized", "skip": "^Future\\b|move (left|right|up|down)|zoom|jump", "may_be_empty": true},
+  {"name": "Buzzedin Brooklyn", "url": "https://buzzedin.com/rent-stabilized/brooklyn", "kind": "stabilized", "split": "View", "must": "DHCR|stabilized"},
+  {"name": "Buzzedin Queens", "url": "https://buzzedin.com/rent-stabilized/queens", "kind": "stabilized", "split": "View", "must": "DHCR|stabilized"},
+  {"name": "Buzzedin Manhattan", "url": "https://buzzedin.com/rent-stabilized/manhattan", "kind": "stabilized", "split": "View", "must": "DHCR|stabilized"},
+  {"name": "Flatbush Gardens", "url": "https://clipperrealty.com/properties/flatbush-gardens/", "kind": "stabilized", "skip": "^WAIT", "no_address": true, "may_be_empty": true, "note": "Сайт просит проверку от ботов, а на странице лист ожидания", "enabled": false},
+  {"name": "GoNoFee (K&R)", "url": "https://gonofee.com/residential-availability", "kind": "stabilized", "may_be_empty": true, "note": "❔ stabilized не у всех квартир этой компании, спроси"}
 ]

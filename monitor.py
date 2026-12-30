@@ -6,6 +6,8 @@ from urllib.parse import urlsplit
 import requests
 from playwright.async_api import async_playwright
 
+import stabilized as rs
+
 HERE = Path(__file__).parent
 API = os.environ.get("TELEGRAM_API", "https://api.telegram.org")
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
@@ -376,6 +378,19 @@ def alert(site, b, level, notes, stats):
             pass
 
 
+def alert_stabilized(site, x, stats):
+    e = html.escape
+    url = rs.link_for(x, site)
+    title = " · ".join(filter(None, [f"${x['price']:,.0f}", x["beds"]]))
+    rec = site_stats(stats, site)
+    send(f"🔑 <b>Rent stabilized</b> · {e(site['name'])}\n\n{e(x['address'])}\n{e(title)}\n\n{e(rs.note(x, site))}\n"
+         f"🔗 <a href=\"{e(url, quote=True)}\">{'Открыть объявление' if x['link'] else 'Найти объявление'}</a>"
+         f" · <a href=\"{e(site['url'], quote=True)}\">Сайт</a>", buttons=keyboard(key(site["url"])))
+    rec["sent"] += 1
+    rec["fit"] += 1
+    save_stats(stats)
+
+
 def show_chat_id():
     me = tg("getMe")
     if not me.ok:
@@ -410,6 +425,7 @@ async def main():
     js, today = (HERE / "extract.js").read_text("utf-8"), dt.date.today()
     oldest = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
     first_run, started, failed = not state, [], []
+    digest, wanted = [], "|".join(ALIASES.get(a.lower(), re.escape(a)) for a in cfg["wanted_areas"])
     gate = asyncio.Semaphore(4)
 
     async with async_playwright() as p:
@@ -421,6 +437,11 @@ async def main():
                 st = state.setdefault(site["url"], {"seen": {}, "fails": 0})
                 try:
                     pages = await asyncio.wait_for(read_site(ctx, site, js), 150)
+                    if site.get("kind") == "stabilized":
+                        found = rs.listings(pages, site)
+                        if not found and not site.get("may_be_empty"):
+                            raise Failed("не нашёл объявления на странице")
+                        return site, st, None, found, 0
                     found = []
                     if st["seen"]:
                         cands = []
@@ -454,6 +475,25 @@ async def main():
             if not res:
                 continue
             site, st, pages, found, more = res
+            if pages is None:  # rent stabilized
+                known = {k for s in sites if s.get("kind") == "stabilized" for k in state.get(s["url"], {}).get("seen", {})}
+                fit = {rs.unit_key(x): x for x in found if rs.fits(x, cfg, OTHER_AREA, wanted)}
+                new = [(k, x) for k, x in fit.items() if key(k) not in known]
+                if st.get("started"):
+                    for k, x in new[:cfg["max_alerts_per_site"]]:
+                        alert_stabilized(site, x, stats)
+                    if len(new) > cfg["max_alerts_per_site"]:
+                        send(f"➕ {html.escape(site['name'])}: ещё {len(new) - cfg['max_alerts_per_site']} новых. {html.escape(site['url'])}")
+                else:
+                    digest += [(site, x) for _, x in new]
+                st["started"] = True
+                keep = (today - dt.timedelta(days=30)).isoformat()
+                st["seen"] = {k: d for k, d in {**st["seen"], **{key(k): today.isoformat() for k in fit}}.items() if d >= keep}
+                st["fails"] = 0
+                st.pop("reason", None)
+                STATE.write_text(json.dumps(state, indent=0, sort_keys=True), "utf-8")
+                print(f"[ok] {site['name']}: объявлений {len(found)}, подходит {len(fit)}, новых {len(new) if st['started'] else 0}")
+                continue
             for b, level, notes in found:
                 alert(site, b, level, notes, stats)
             if more > 0:
@@ -468,6 +508,12 @@ async def main():
         await browser.close()
 
     STATE.write_text(json.dumps(state, indent=0, sort_keys=True), "utf-8")
+    if digest:  # первый раз видим сайт: одно сообщение списком вместо десятков отдельных
+        digest.sort(key=lambda p: p[1]["price"])
+        for i in range(0, min(len(digest), 45), 15):
+            send(f"🔑 <b>Rent stabilized: что есть сейчас</b> ({i + 1}–{min(i + 15, len(digest))} из {len(digest)})\n\n" + "\n".join(
+                f"• ${x['price']:,.0f} · {html.escape(x['beds'])} · <a href=\"{html.escape(rs.link_for(x, s), quote=True)}\">{html.escape(x['address'])}</a>"
+                for s, x in digest[i:i + 15]) + "\n\nДальше буду присылать только новые.")
     if first_run:
         send(f"✅ Бот запущен. Слежу за сайтами: {len(started)}. Текущие объявления запомнил, дальше пришлю только новые."
              + (f"\n\n⚠️ Не открылись: {html.escape(', '.join(failed))}" if failed else ""))
