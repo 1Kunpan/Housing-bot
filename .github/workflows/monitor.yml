@@ -18,7 +18,7 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: monitor
+  group: probe
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -36,16 +36,7 @@ jobs:
           git config user.email housing-bot@users.noreply.github.com
       - name: Check sites
         id: check
-        run: ./check_loop.sh
+        run: python probe.py
         env:
           PYTHONUNBUFFERED: "1"
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           INCOME: ${{ secrets.INCOME }}
-          EXAMPLE: ${{ inputs.example }}
-          DURATION: ${{ inputs.duration || '19800' }}
-      - name: Start next run
-        if: always() && !cancelled() && steps.check.outcome != 'skipped' && inputs.example != true
-        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/monitor.yml/dispatches" -f ref=main
-        env:
-          GH_TOKEN: ${{ github.token }}
