@@ -215,8 +215,40 @@
 "fff8ad0bc8047484": "2026-12-30"
 }
 },
+"https://buzzedin.com/rent-stabilized/brooklyn": {
+"fails": 0,
+"seen": {
+"0552a1229a2bdf69": "2026-12-30",
+"1d0ac29245464d3d": "2026-12-30",
+"37a6b4f480b0ffab": "2026-12-30",
+"71abca52e53608fd": "2026-12-30",
+"bd2f8af9fbc25077": "2026-12-30",
+"f70d03cc33dcc6b0": "2026-12-30",
+"fcbb38237b064fdc": "2026-12-30"
+},
+"started": true
+},
+"https://buzzedin.com/rent-stabilized/manhattan": {
+"fails": 0,
+"seen": {
+"4d00cc3c39ba18f2": "2026-12-30",
+"f1d2b34ec204c677": "2026-12-30"
+},
+"started": true
+},
+"https://buzzedin.com/rent-stabilized/queens": {
+"fails": 0,
+"seen": {
+"25a4c5c2e65df3b0": "2026-12-30",
+"28562b49f1dfdaf2": "2026-12-30",
+"2c851cf56309b31c": "2026-12-30",
+"956d9ced666da9a0": "2026-12-30",
+"b1cc8be6514a4456": "2026-12-30"
+},
+"started": true
+},
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 337,
+"fails": 338,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -375,6 +407,11 @@
 "fa4bd3c44797ab93": "2026-12-30",
 "fd1bcee3cdf39081": "2026-12-30"
 }
+},
+"https://gonofee.com/residential-availability": {
+"fails": 0,
+"seen": {},
+"started": true
 },
 "https://hobokennj.gov/resources/affordable-housing": {
 "fails": 0,
@@ -3321,7 +3358,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 383,
+"fails": 384,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -3680,6 +3717,62 @@
 "ffe717e73b118fb4": "2026-12-30"
 }
 },
+"https://www.openigloo.com/listings/borough:brooklyn%7Cprice:0-2300%7Cstatus:rent-stabilized": {
+"fails": 0,
+"seen": {
+"13283b8c4e38e138": "2026-12-30"
+},
+"started": true
+},
+"https://www.openigloo.com/listings/borough:manhattan%7Cprice:0-2300%7Cstatus:rent-stabilized": {
+"fails": 0,
+"seen": {
+"02c593dbaaea9dc5": "2026-12-30",
+"8b56535e33fe0a7d": "2026-12-30"
+},
+"started": true
+},
+"https://www.openigloo.com/listings/borough:queens%7Cprice:0-2300%7Cstatus:rent-stabilized": {
+"fails": 0,
+"seen": {
+"cbc9ba8c0dd6c89f": "2026-12-30"
+},
+"started": true
+},
+"https://www.reasier.com/current-rent-stabilized": {
+"fails": 0,
+"seen": {
+"0552a1229a2bdf69": "2026-12-30",
+"05901e1d150850a9": "2026-12-30",
+"081ba7e92321b336": "2026-12-30",
+"1674548ddffa29dd": "2026-12-30",
+"1a67eced25e4baac": "2026-12-30",
+"1d814f131a099f0a": "2026-12-30",
+"22a60894af661bb0": "2026-12-30",
+"2421161ce3bc99b1": "2026-12-30",
+"25a4c5c2e65df3b0": "2026-12-30",
+"382138c9687d0f32": "2026-12-30",
+"3b8f31b6b2902f7f": "2026-12-30",
+"465897e82a0f2a7a": "2026-12-30",
+"4d00cc3c39ba18f2": "2026-12-30",
+"64872a198b93ca99": "2026-12-30",
+"70aa94156539f83c": "2026-12-30",
+"760a303437318741": "2026-12-30",
+"7b24cbffd1b3ad90": "2026-12-30",
+"92854fed546c95a1": "2026-12-30",
+"956d9ced666da9a0": "2026-12-30",
+"9e080b7b5dd13f7e": "2026-12-30",
+"a1045ad6cda2d37b": "2026-12-30",
+"b1cc8be6514a4456": "2026-12-30",
+"b46132b394a5a088": "2026-12-30",
+"c8e11d17d9ad084d": "2026-12-30",
+"ce06325c539c6dad": "2026-12-30",
+"d8e7196f062e2dcc": "2026-12-30",
+"e1514340975f9758": "2026-12-30",
+"ef82d2fcf816428e": "2026-12-30"
+},
+"started": true
+},
 "https://www.settlementhousingfund.org/find-housing/": {
 "fails": 0,
 "seen": {
@@ -3951,7 +4044,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 383,
+"fails": 384,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
