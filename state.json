@@ -248,6 +248,7 @@
 "28562b49f1dfdaf2": "2026-12-30",
 "2c851cf56309b31c": "2026-12-30",
 "326e6f83b0da9b65": "2026-12-31",
+"47ba45b8244b2134": "2026-12-31",
 "6ea48dc4d0d0fa68": "2026-12-31",
 "8043c95577b16554": "2026-12-31",
 "956d9ced666da9a0": "2026-12-31",
@@ -257,7 +258,7 @@
 "started": true
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 418,
+"fails": 419,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -423,8 +424,7 @@
 "started": true
 },
 "https://hobokennj.gov/resources/affordable-housing": {
-"fails": 2,
-"reason": "Error",
+"fails": 0,
 "seen": {
 "005f121eb79c8267": "2026-12-31",
 "026f65eee1efc93e": "2026-12-31",
@@ -2834,7 +2834,8 @@
 }
 },
 "https://www.clintonmanagement.com/availabilities/affordable/": {
-"fails": 0,
+"fails": 1,
+"reason": "TimeoutError",
 "seen": {
 "0240084e476a4d3c": "2026-12-31",
 "083ed45847140657": "2026-12-31",
@@ -3393,7 +3394,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 464,
+"fails": 465,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4084,7 +4085,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 464,
+"fails": 465,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
