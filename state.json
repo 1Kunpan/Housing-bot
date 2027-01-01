@@ -262,7 +262,7 @@
 "started": true
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 455,
+"fails": 456,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -303,7 +303,8 @@
 }
 },
 "https://fifthave.org/re-rental-availabilities/": {
-"fails": 0,
+"fails": 1,
+"reason": "\u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u0443\u0441\u0442\u0430\u044f",
 "seen": {
 "067643844eb85ff5": "2027-01-01",
 "06cb75f132725b4b": "2027-01-01",
@@ -428,7 +429,7 @@
 "started": true
 },
 "https://hobokennj.gov/resources/affordable-housing": {
-"fails": 32,
+"fails": 33,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 404",
 "seen": {
 "005f121eb79c8267": "2026-12-31",
@@ -2632,7 +2633,7 @@
 "38f10447a7e50b36": "2027-01-01",
 "398991009da1d251": "2027-01-01",
 "39d411436afee7ae": "2027-01-01",
-"3a9697b614522957": "2026-12-31",
+"3a9697b614522957": "2027-01-01",
 "3ac6bfebaaa6d5a6": "2027-01-01",
 "3be1d422a46085e1": "2027-01-01",
 "3db8b3f6d5df9cd4": "2027-01-01",
@@ -2737,7 +2738,7 @@
 "a8d2efddeb8af704": "2027-01-01",
 "aa6d1c4e75e687a0": "2027-01-01",
 "aab18a6db1442378": "2027-01-01",
-"ab0002ea7ab54db7": "2026-12-31",
+"ab0002ea7ab54db7": "2027-01-01",
 "adbea607a7939245": "2027-01-01",
 "b01907dcd5e014cf": "2027-01-01",
 "b1294b500c5a8a81": "2027-01-01",
@@ -3377,7 +3378,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 501,
+"fails": 502,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4072,7 +4073,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 501,
+"fails": 502,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
