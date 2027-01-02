@@ -262,7 +262,7 @@
 "started": true
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 497,
+"fails": 498,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -428,7 +428,7 @@
 "started": true
 },
 "https://hobokennj.gov/resources/affordable-housing": {
-"fails": 74,
+"fails": 75,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 404",
 "seen": {
 "005f121eb79c8267": "2026-12-31",
@@ -925,10 +925,12 @@
 "b431aeda2ba0e988": "2027-01-02",
 "b76deddd2fd2f126": "2027-01-02",
 "bd62c6e9e50c5c61": "2027-01-02",
+"c3eefb58d7c42440": "2027-01-02",
 "d00e8f7c7b700a37": "2027-01-02",
 "d2e19e7535467cdc": "2027-01-02",
 "dbb062fcdb794196": "2027-01-02",
 "dd44b18273330c23": "2027-01-02",
+"e0f4f767ac88a930": "2027-01-02",
 "e753cb9b02e695df": "2027-01-02",
 "f1138a86fbf695eb": "2027-01-02",
 "f4b5550495d7f5c1": "2027-01-02",
@@ -2869,8 +2871,7 @@
 }
 },
 "https://www.jerseycitynj.gov/cityhall/HousingAndDevelopment/affordable_housing/recent_affordable_housing_postings": {
-"fails": 1,
-"reason": "TimeoutError",
+"fails": 0,
 "seen": {
 "00b0ab09e73c3689": "2027-01-02",
 "012ef2eb8fc9ac6a": "2027-01-02",
@@ -3358,7 +3359,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 543,
+"fails": 544,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4053,7 +4054,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 543,
+"fails": 544,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4341,10 +4342,12 @@
 "b8a1397fa72ed49c": "2027-01-02",
 "bd938c688f49b77c": "2027-01-02",
 "c125d0397b605657": "2027-01-02",
+"c3eefb58d7c42440": "2027-01-02",
 "c796ae411733d160": "2027-01-02",
 "c852fe287ffbc9c7": "2027-01-02",
 "d1bc36e6467a1ac4": "2027-01-02",
 "dbb062fcdb794196": "2027-01-02",
+"e0f4f767ac88a930": "2027-01-02",
 "e27250783c704346": "2027-01-02",
 "e47638179b484899": "2027-01-02",
 "e57debccf341cc2c": "2027-01-02",
