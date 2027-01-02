@@ -227,6 +227,7 @@
 "37a6b4f480b0ffab": "2026-12-30",
 "5335c1944c07f84d": "2027-01-02",
 "71abca52e53608fd": "2026-12-30",
+"8bededb9fcce67d3": "2027-01-02",
 "95db466012241850": "2027-01-01",
 "bd2f8af9fbc25077": "2026-12-30",
 "cc0ced7f03c3118e": "2027-01-02",
@@ -267,7 +268,7 @@
 "started": true
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 531,
+"fails": 532,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -433,7 +434,7 @@
 "started": true
 },
 "https://hobokennj.gov/resources/affordable-housing": {
-"fails": 108,
+"fails": 109,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 404",
 "seen": {
 "005f121eb79c8267": "2026-12-31",
@@ -3213,8 +3214,8 @@
 }
 },
 "https://www.mns.com/affordable_units": {
-"fails": 1,
-"reason": "Error",
+"fails": 2,
+"reason": "TimeoutError",
 "seen": {
 "046fb6f7a742761c": "2027-01-02",
 "093e7d5fdbaacfa9": "2027-01-02",
@@ -3365,7 +3366,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 577,
+"fails": 578,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4060,7 +4061,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 577,
+"fails": 578,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
