@@ -106,7 +106,8 @@
 }
 },
 "https://afny.org/re-rentals": {
-"fails": 0,
+"fails": 1,
+"reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 403",
 "seen": {
 "05812c4d496ac667": "2027-01-02",
 "065d1b176b503bf6": "2027-01-02",
@@ -262,7 +263,7 @@
 "started": true
 },
 "https://east-village-homes-owner-llc.rentcafewebsite.com/": {
-"fails": 499,
+"fails": 500,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {
 "15a53f61f6087003": "2026-12-22",
@@ -428,7 +429,7 @@
 "started": true
 },
 "https://hobokennj.gov/resources/affordable-housing": {
-"fails": 76,
+"fails": 77,
 "reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 404",
 "seen": {
 "005f121eb79c8267": "2026-12-31",
@@ -814,7 +815,8 @@
 }
 },
 "https://iaffordny.com/re-rentals": {
-"fails": 0,
+"fails": 1,
+"reason": "\u043e\u0448\u0438\u0431\u043a\u0430 HTTP 403",
 "seen": {
 "056e22b6f7137dc5": "2027-01-02",
 "05812c4d496ac667": "2027-01-02",
@@ -3359,7 +3361,7 @@
 }
 },
 "https://www.nyc.gov/site/hpd/services-and-information/find-affordable-housing-re-rentals.page": {
-"fails": 545,
+"fails": 546,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
@@ -4054,7 +4056,7 @@
 }
 },
 "https://www.sterling23.com/?page=affordable": {
-"fails": 545,
+"fails": 546,
 "reason": "\u0441\u0430\u0439\u0442 \u043f\u0440\u043e\u0441\u0438\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0442 \u0431\u043e\u0442\u043e\u0432",
 "seen": {}
 },
